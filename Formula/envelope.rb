@@ -10,23 +10,23 @@ class Envelope < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/tymrtn/U1F4E7/releases/download/v1.3.26/envelope-1.3.26-aarch64-apple-darwin.tar.gz"
-      sha256 "0852f55e96e14c4812d422e27eef40f8584ae0f7e43f126e73740a7d536be37b"
+      url "https://github.com/tymrtn/U1F4E7/releases/download/v1.3.27/envelope-1.3.27-aarch64-apple-darwin.tar.gz"
+      sha256 "cffe231ca74e9fe5ce8e76b827368d417f4f6543e97b41d5a38a59d766b5e396"
     end
     on_intel do
-      url "https://github.com/tymrtn/U1F4E7/releases/download/v1.3.26/envelope-1.3.26-x86_64-apple-darwin.tar.gz"
-      sha256 "a2f785fca5d9ea9a88c729c8c05f989b9a79ca0adf033de646e65feff7acea75"
+      url "https://github.com/tymrtn/U1F4E7/releases/download/v1.3.27/envelope-1.3.27-x86_64-apple-darwin.tar.gz"
+      sha256 "3a50de287e70ff3b940707ddc479c2d34071a9708c52a28240510be329e300c8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tymrtn/U1F4E7/releases/download/v1.3.26/envelope-1.3.26-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "86afe2bbb70aaa990061efc25b9b628fb270af385252601657031ba420360785"
+      url "https://github.com/tymrtn/U1F4E7/releases/download/v1.3.27/envelope-1.3.27-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8ce64dfba9e495f0ae5ae176bed590786a90be3fbd5c52b407614db866681d15"
     end
     on_intel do
-      url "https://github.com/tymrtn/U1F4E7/releases/download/v1.3.26/envelope-1.3.26-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "394bc03de0fe7d168e52eeabee107ef772b2f765933900865f71989e6198401a"
+      url "https://github.com/tymrtn/U1F4E7/releases/download/v1.3.27/envelope-1.3.27-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6223cd2a4080a5132194604898269481a82b4aecc706ad78d225cf3a7fef85ac"
     end
   end
 
